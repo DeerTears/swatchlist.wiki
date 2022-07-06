@@ -1,4 +1,4 @@
-## Working with Swatches
+## Working with swatches
 
 **Add**: Click "Add to Palette" button next to the colour sliders.
 
