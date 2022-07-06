@@ -10,7 +10,7 @@
 
 ## Saving your swatches
 
-**File -> Rename** gives your file a new name when being saved.
+**File -> Rename** gives your file a new name when being saved. Your current filename is shown as the window title.
 
 **File -> Save** overwrites any identically-named file, or saves a new file if the name is different.
 
